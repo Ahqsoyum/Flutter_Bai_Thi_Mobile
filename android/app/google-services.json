@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "532144843494",
+    "firebase_url": "https://exotic-shop-mobileapp-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "exotic-shop-mobileapp",
+    "storage_bucket": "exotic-shop-mobileapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532144843494:android:f067b675669232f3bf2927",
+        "android_client_info": {
+          "package_name": "com.example.bai_thi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_rwtw5_tALbiFzaOzoTPcQQvd_NE8veg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
